@@ -1,0 +1,7 @@
+.products_container {
+  margin: 40px 100px;
+}
+.view_all button{
+  border: 1px solid black;
+  background-color: rgb(206 215 230);
+}

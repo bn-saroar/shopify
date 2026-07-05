@@ -1,0 +1,48 @@
+.all-navitem {
+    margin-left: 40px;
+    margin-right: 40px;
+    padding: 10px 16px;
+}
+
+.nav-links {
+    margin-left: 112px;
+}
+
+.nav-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 16%;
+    height: 84px;
+    background-color: #99afd4;
+    z-index: -1;
+    border-radius: 0px 100px 100px 0px;
+}
+
+.nav-links ul hr {
+    border-radius: 100px;
+    border: 1px solid rgb(219, 71, 71);
+
+}
+
+.nav-links ul li {
+    color: rgb(31, 31, 31);
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.btn-login {
+    background-color: #558b2f;
+    color: rgb(255, 255, 255);
+    border: none;
+    padding: 15px 60px;
+    border-radius: 75px;
+    cursor: pointer;
+    font-weight: 500;
+    font-size: 18px;
+    transition: all 0.3s ease-in-out;
+}
+
+.btn-login:hover {
+    background-color: #ff7a1a;
+}

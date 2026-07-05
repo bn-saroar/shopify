@@ -1,0 +1,158 @@
+/* Page Background */
+.checkout {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  /* background: #eef1f6; */
+}
+
+/* Top Steps */
+.Checkout-wrapper {
+  display: flex;
+  justify-content: flex-end;
+  gap: 20px;
+  padding: 20px 40px;
+  background: #fff;
+  border-bottom: 1px solid #eee;
+  font-size: 14px;
+}
+
+.Checkout-wrapper strong {
+  color: #4a67ff;
+}
+
+/* Layout */
+.Checkout-container {
+  display: flex;
+  /* max-width: 1200px; */
+  margin: 30px;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* Left Section */
+.Checkout-left {
+  width: 60%;
+  padding: 30px;
+  border-right: 1px solid #eee;
+}
+
+.Checkout-left h2 {
+  margin-top: 0;
+}
+
+/* Right Section */
+.Checkout-right {
+  width: 40%;
+  padding: 30px;
+  background: #fafafa;
+}
+
+/* Inputs */
+.input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+/* Row layout */
+.Checkout-options {
+  display: flex;
+  gap: 10px;
+}
+
+/* Delivery / Pickup buttons */
+.box {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  cursor: pointer;
+  text-align: center;
+}
+
+.box.active {
+  border-color: #4a67ff;
+  background: #eef1ff;
+  color: #4a67ff;
+}
+
+/* Product list */
+.Checkout-product {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.Checkout-product img {
+  width: 60px;
+  height: 60px;
+  border-radius: 6px;
+}
+
+/* Summary */
+.Checkout-summary {
+  margin-top: 20px;
+}
+
+.Checkout-summary div {
+  display: flex;
+  justify-content: space-between;
+  margin: 6px 0;
+  font-size: 14px;
+}
+
+.Checkout-summary .total {
+  font-weight: bold;
+  font-size: 16px;
+}
+
+/* Button */
+.Checkout-btn {
+  width: 100%;
+  padding: 12px;
+  background: #4a67ff;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  margin-top: 20px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.Checkout-btn:hover {
+  background: #3a55e0;
+}
+
+/* Small text */
+.Checkout-small {
+  font-size: 12px;
+  color: gray;
+  margin-top: 15px;
+}
+
+.payment-section {
+  margin-top: 20px;
+}
+
+.payment-option {
+  display: block;
+  border: 1px solid #ccc;
+  padding: 12px;
+  border-radius: 6px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+.payment-option input {
+  margin-right: 8px;
+}
+
+.payment-option:has(input:checked) {
+  border-color: #4a67ff;
+  background: #eef1ff;
+  color: #4a67ff;
+}

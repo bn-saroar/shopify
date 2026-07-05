@@ -1,0 +1,33 @@
+.admin-container {
+      font-family: 'Inter', sans-serif;
+      background: #0f172a;
+    }
+
+    .glass {
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .sidebar-link.active {
+      background: linear-gradient(to right, #6366f1, #8b5cf6);
+      color: white;
+      box-shadow: 0 10px 30px rgba(99, 102, 241, 0.4);
+    }
+
+    .card-hover:hover {
+      transform: translateY(-4px);
+      transition: all 0.3s ease;
+    }
+
+    .chart-bar {
+      animation: grow 1s ease forwards;
+      transform-origin: bottom;
+      transform: scaleY(0);
+    }
+
+    @keyframes grow {
+      to {
+        transform: scaleY(1);
+      }
+    }

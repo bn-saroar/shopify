@@ -1,0 +1,106 @@
+.hero-container{
+    background-color: #c1dbc1;
+
+
+}
+
+.herobanner {
+    position: relative;
+    background-image: url('../../Assets/banner.png');
+    background-size: 52%;
+    /* image chhoti ho jayegi */
+    background-repeat: no-repeat;
+    background-position: 80%;
+    height: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+}
+
+/* .herobanner::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+} */
+
+.banner-text {
+    position: relative;
+    color: #fff;
+}
+/* .banner-text h1,
+.banner-text p {
+    font-size: 48px;
+    margin-bottom: 20px;
+    color: #1A1A1A;
+    font-weight: bold;
+} */
+
+.shop-now-button {
+    position: relative;
+    margin-top: 20px;
+    padding: 14px 40px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #ffffff;
+    background: linear-gradient(135deg, #4a7c24, #8bc34a);
+    border: none;
+    border-radius: 999px;
+    cursor: pointer;
+    overflow: hidden;
+    letter-spacing: 0.5px;
+    z-index: 1;
+    transition: all 0.35s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* soft glow base */
+.shop-now-button::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    background: radial-gradient(circle at top left, rgba(255,255,255,0.25), transparent 60%);
+    opacity: 0.6;
+    transition: opacity 0.4s ease;
+    z-index: -1;
+}
+
+/* glossy moving shine */
+.shop-now-button::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -150%;
+    width: 50%;
+    height: 100%;
+    background: linear-gradient(
+        120deg,
+        rgba(255,255,255,0) 0%,
+        rgba(255,255,255,0.6) 50%,
+        rgba(255,255,255,0) 100%
+    );
+    transform: skewX(-25deg);
+    transition: left 0.7s ease;
+}
+
+/* hover magic */
+.shop-now-button:hover {
+    transform: translateY(-4px) scale(1.02);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    background: linear-gradient(135deg, #e05500, #ff7a1a);
+}
+
+.shop-now-button:hover::after {
+    left: 150%;
+}
+
+.shop-now-button:hover::before {
+    opacity: 0.9;
+}
+
+/* click feel */
+.shop-now-button:active {
+    transform: translateY(-1px) scale(0.98);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}

@@ -1,0 +1,145 @@
+.viewcard {
+    font-family: Arial, sans-serif;
+    /* background: #f7f7f7; */
+    margin: 0;
+    padding: 40px;
+}
+
+.viewcard-container {
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    align-items: flex-start;
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+.viewcard-left {
+    display: flex;
+    gap: 15px;
+}
+
+.viewcard-thumbnails {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.viewcard-thumbnails img {
+    width: 70px;
+    border-radius: 10px;
+    cursor: pointer;
+    border: 1px solid #ddd;
+}
+
+.viewcard-main-image img {
+    width: 350px;
+    border-radius: 12px;
+}
+
+.viewcard-right {
+    max-width: 400px;
+}
+
+.viewcard-right h1 {
+    margin: 0 0 10px;
+    font-size: 28px;
+}
+
+.viewcard-rating {
+    color: #f5a623;
+    margin-bottom: 10px;
+}
+
+.viewcard-price {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.viewcard-old-price {
+    text-decoration: line-through;
+}
+
+.viewcard-discount {
+    color: red;
+    margin-left: 10px;
+}
+
+.viewcard-desc {
+    margin: 15px 0;
+    color: #555;
+}
+
+.viewcard-colors {
+    display: flex;
+    gap: 10px;
+    margin: 10px 0;
+}
+
+.viewcard-colors .color {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    cursor: pointer;
+    border: 2px solid transparent;
+}
+
+.viewcard-colors .color.active {
+    border: 2px solid #000;
+}
+
+.viewcard-sizes {
+    display: flex;
+    gap: 10px;
+    margin: 15px 0;
+}
+
+.viewcard-sizes .size {
+    padding: 8px 14px;
+    border-radius: 20px;
+    background: #eee;
+    cursor: pointer;
+}
+
+.viewcard-sizes .size.active {
+    background: #000;
+    color: #fff;
+}
+
+.viewcard-cart {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.viewcard-qty {
+    display: flex;
+    align-items: center;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.viewcard-qty button {
+    padding: 8px 12px;
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+
+.viewcard-qty span {
+    padding: 0 10px;
+}
+
+.viewcard-btn {
+    flex: 1;
+    padding: 12px;
+    border-radius: 25px;
+    border: none;
+    background: #000;
+    color: #fff;
+    cursor: pointer;
+    font-size: 16px;
+}
